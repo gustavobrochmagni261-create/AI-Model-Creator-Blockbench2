@@ -3,6 +3,10 @@ Plugin.register('ai_model_creator', {
     author: 'AI Model Creator Team',
     description: 'Teste de carregamento.',
     icon: 'extension',
-    version: '1.0.6',
-    variant: 'web'
+    version: '1.0.7',
+    variant: 'web',
+
+    onload() {
+        console.log('AI Model Creator carregado!');
+    }
 });
